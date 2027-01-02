@@ -1,9 +1,10 @@
-# Agile-mini-project
+# Agile-Mini-Project
 
 1.yash Pawar
 2.sani Pawar
 3.Rupali Shewale
-
+4.Harshada Patil
+5.Monika Shewale
 
 ## Project Description
 
